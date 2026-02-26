@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objekt</title>
+</head>
+
+<body>
+    <h1>Makeup</h1>
+    <main>
+        <section id="section_makeupliste">
+
+        </section>
+    </main>
+    <script>
+        const makeup = {
+            name: "Blush",
+            color: "peach",
+            size: "12ml"
+        }
+
+        const section_makeupliste = document.querySelector("#section_makeupliste");
+
+        function showMakeup() {
+            console.log(makeup);
+            section_makeupliste.innerHTML = `<article>
+                <h2>${makeup.name}</h2>
+                <p>${makeup.color}</p>
+                <p>${makeup.size}</p>
+            </article>`;
+        }
+
+        showMakeup();
+    </script>
+</body>
+
+</html>
